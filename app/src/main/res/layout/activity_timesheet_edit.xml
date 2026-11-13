@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_ts_edit_employee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.AppCompat.Title" />
+
+        <Spinner
+            android:id="@+id/spinner_ts_employee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/label_employee"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_ts_edit_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_ts_reject_reason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/error"
+            android:visibility="gone" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_week_start" android:text="@string/label_week_start" />
+        <EditText
+            android:id="@+id/et_week_start"
+            style="@style/FormField"
+            android:focusable="false"
+            android:inputType="none" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:stretchColumns="0">
+
+            <TableRow>
+                <TextView android:id="@+id/tv_day_0" style="@style/DayLabel" android:labelFor="@+id/et_hours_mon" />
+                <EditText android:id="@+id/et_hours_mon" style="@style/HoursField" />
+            </TableRow>
+            <TableRow>
+                <TextView android:id="@+id/tv_day_1" style="@style/DayLabel" android:labelFor="@+id/et_hours_tue" />
+                <EditText android:id="@+id/et_hours_tue" style="@style/HoursField" />
+            </TableRow>
+            <TableRow>
+                <TextView android:id="@+id/tv_day_2" style="@style/DayLabel" android:labelFor="@+id/et_hours_wed" />
+                <EditText android:id="@+id/et_hours_wed" style="@style/HoursField" />
+            </TableRow>
+            <TableRow>
+                <TextView android:id="@+id/tv_day_3" style="@style/DayLabel" android:labelFor="@+id/et_hours_thu" />
+                <EditText android:id="@+id/et_hours_thu" style="@style/HoursField" />
+            </TableRow>
+            <TableRow>
+                <TextView android:id="@+id/tv_day_4" style="@style/DayLabel" android:labelFor="@+id/et_hours_fri" />
+                <EditText android:id="@+id/et_hours_fri" style="@style/HoursField" />
+            </TableRow>
+            <TableRow>
+                <TextView android:id="@+id/tv_day_5" style="@style/DayLabel" android:labelFor="@+id/et_hours_sat" />
+                <EditText android:id="@+id/et_hours_sat" style="@style/HoursField" />
+            </TableRow>
+            <TableRow>
+                <TextView android:id="@+id/tv_day_6" style="@style/DayLabel" android:labelFor="@+id/et_hours_sun" />
+                <EditText android:id="@+id/et_hours_sun" style="@style/HoursField" />
+            </TableRow>
+        </TableLayout>
+
+        <TextView
+            android:id="@+id/tv_ts_total"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_ts_notes" android:text="@string/label_notes" />
+        <EditText
+            android:id="@+id/et_ts_notes"
+            style="@style/FormField"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_save_draft"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_save_draft" />
+
+            <Button
+                android:id="@+id/btn_submit_timesheet"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_submit" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_approval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/btn_reject_timesheet"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_reject" />
+
+            <Button
+                android:id="@+id/btn_approve_timesheet"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/action_approve" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

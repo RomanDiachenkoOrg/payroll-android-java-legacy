@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_welcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.AppCompat.Title" />
+
+        <TextView
+            android:id="@+id/tv_role"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <TextView style="@style/DashboardLabel" android:text="@string/dash_headcount" />
+        <TextView android:id="@+id/tv_headcount" style="@style/DashboardValue" />
+
+        <TextView style="@style/DashboardLabel" android:text="@string/dash_last_payroll" />
+        <TextView android:id="@+id/tv_last_payroll" style="@style/DashboardValue" />
+
+        <TextView style="@style/DashboardLabel" android:text="@string/dash_pending_timesheets" />
+        <TextView android:id="@+id/tv_pending_timesheets" style="@style/DashboardValue" />
+
+        <TextView style="@style/DashboardLabel" android:text="@string/dash_next_pay_date" />
+        <TextView android:id="@+id/tv_next_pay_date" style="@style/DashboardValue" />
+
+        <TextView
+            style="@style/DashboardLabel"
+            android:layout_marginTop="16dp"
+            android:text="@string/dash_recent_runs" />
+
+        <TableLayout
+            android:id="@+id/table_recent_runs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="0" />
+
+        <Button
+            android:id="@+id/btn_go_employees"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/title_employees" />
+
+        <Button
+            android:id="@+id/btn_go_timesheets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_timesheets" />
+
+        <Button
+            android:id="@+id/btn_go_payruns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_payruns" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="employee_status_filter">
+        <item>All statuses</item>
+        <item>Active</item>
+        <item>Inactive</item>
+    </string-array>
+
+    <string-array name="employee_sort">
+        <item>Name</item>
+        <item>Hire date</item>
+        <item>Department</item>
+    </string-array>
+
+    <string-array name="timesheet_status_filter">
+        <item>All</item>
+        <item>Draft</item>
+        <item>Submitted</item>
+        <item>Approved</item>
+        <item>Rejected</item>
+    </string-array>
+</resources>

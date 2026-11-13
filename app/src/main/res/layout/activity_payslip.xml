@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/ll_payslip_standard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_ps_employee"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.AppCompat.Title" />
+
+            <TextView
+                android:id="@+id/tv_ps_period"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/tv_ps_hours"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" />
+
+            <TextView style="@style/DetailLabel" android:text="@string/label_gross" />
+            <TextView android:id="@+id/tv_ps_gross" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="@string/label_income_tax" />
+            <TextView android:id="@+id/tv_ps_tax" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="@string/label_social" />
+            <TextView android:id="@+id/tv_ps_social" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="@string/label_pension_amount" />
+            <TextView android:id="@+id/tv_ps_pension" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="@string/label_other" />
+            <TextView android:id="@+id/tv_ps_other" style="@style/DetailValue" />
+
+            <TextView style="@style/DetailLabel" android:text="@string/label_net" />
+            <TextView
+                android:id="@+id/tv_ps_net"
+                style="@style/DetailValue"
+                android:textAppearance="@style/TextAppearance.AppCompat.Headline" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_ps_print"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:fontFamily="monospace"
+            android:padding="12dp"
+            android:textColor="@android:color/black"
+            android:textSize="12sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

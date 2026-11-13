@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_first_name" android:text="@string/label_first_name" />
+        <EditText
+            android:id="@+id/et_first_name"
+            style="@style/FormField"
+            android:inputType="textPersonName|textCapWords" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_last_name" android:text="@string/label_last_name" />
+        <EditText
+            android:id="@+id/et_last_name"
+            style="@style/FormField"
+            android:inputType="textPersonName|textCapWords" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_email_edit" android:text="@string/label_email" />
+        <EditText
+            android:id="@+id/et_email_edit"
+            style="@style/FormField"
+            android:inputType="textEmailAddress" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_phone" android:text="@string/label_phone" />
+        <EditText
+            android:id="@+id/et_phone"
+            style="@style/FormField"
+            android:inputType="phone" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_job_title" android:text="@string/label_job_title" />
+        <EditText
+            android:id="@+id/et_job_title"
+            style="@style/FormField"
+            android:inputType="textCapWords" />
+
+        <TextView style="@style/FormLabel" android:text="@string/label_department" />
+        <Spinner
+            android:id="@+id/spinner_edit_department"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/label_department" />
+
+        <TextView style="@style/FormLabel" android:text="@string/label_pay_type" />
+        <RadioGroup
+            android:id="@+id/rg_pay_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rb_salaried"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/pay_salaried" />
+
+            <RadioButton
+                android:id="@+id/rb_hourly"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/pay_hourly" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/tv_amount_label"
+            style="@style/FormLabel"
+            android:labelFor="@+id/et_amount"
+            android:text="@string/label_annual_salary" />
+        <EditText
+            android:id="@+id/et_amount"
+            style="@style/FormField"
+            android:inputType="numberDecimal" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_hire_date" android:text="@string/label_hire_date" />
+        <EditText
+            android:id="@+id/et_hire_date"
+            style="@style/FormField"
+            android:focusable="false"
+            android:hint="@string/hint_date"
+            android:inputType="none" />
+
+        <CheckBox
+            android:id="@+id/cb_pension"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/label_pension" />
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/et_other_deduction" android:text="@string/label_other_deduction" />
+        <EditText
+            android:id="@+id/et_other_deduction"
+            style="@style/FormField"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/btn_save_employee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/action_save" />
+    </LinearLayout>
+</ScrollView>
