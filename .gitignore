@@ -15,3 +15,7 @@
 bin/
 gen/
 out/
+
+# qualinaut: local state and secrets
+.qlt/
+.env
